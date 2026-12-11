@@ -1,0 +1,139 @@
+/* La Piazza Italia — Forks Township PA (template-v2, built 2026-12-11, t_54a3ec7b)
+   Palette: basil green / brick terracotta / wheat gold / parchment cream. */
+:root{
+  --green:#1f3d2e; --green-2:#2a5240; --green-3:#16301f;
+  --brick:#b7432c; --brick-2:#9c3520;
+  --gold:#d9a441; --gold-2:#c08c2e;
+  --cream:#faf5ec; --cream-2:#f3ecdd; --paper:#fffdf8;
+  --ink:#262019; --ink-2:#5a5044; --line:#e2d8c4;
+  --serif:Georgia,"Times New Roman",Times,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.55;font-size:16px}
+img{max-width:100%;height:auto}
+a{color:var(--brick-2)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--green);color:#fff;padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+
+/* header */
+.top{background:var(--green);color:#f6f1e4;border-bottom:4px solid var(--gold)}
+.topwrap{display:flex;align-items:center;gap:18px;padding:12px 18px;flex-wrap:wrap}
+.brand{font-family:var(--serif);font-size:1.35rem;color:#fff;text-decoration:none;letter-spacing:.02em;display:flex;align-items:center;gap:10px}
+.brand .mark{width:26px;height:26px;flex:0 0 26px}
+.nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.nav a{color:#e9e2cf;text-decoration:none;padding:7px 11px;border-radius:6px;font-size:.95rem}
+.nav a:hover{background:var(--green-2)}
+.nav a.on{background:var(--green-3);color:var(--gold)}
+.top .btn{margin-left:6px}
+
+/* buttons */
+.btn{display:inline-block;background:var(--brick);color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;font-weight:600;border:2px solid var(--brick)}
+.btn:hover{background:var(--brick-2);border-color:var(--brick-2)}
+.btn-ghost{background:transparent;color:var(--green);border-color:var(--green)}
+.btn-ghost:hover{background:var(--green);color:#fff}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:#3a2c10}
+.btn-gold:hover{background:var(--gold-2);border-color:var(--gold-2)}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--green-3) 0%,var(--green) 55%,var(--green-2) 100%);color:#f8f3e6;padding:64px 18px 54px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(600px 260px at 82% 18%,rgba(217,164,65,.16),transparent 70%);pointer-events:none}
+.heroinner{max-width:1080px;margin:0 auto;position:relative;z-index:1}
+.hero .kicker{color:var(--gold);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin-bottom:14px}
+.hero h1{font-family:var(--serif);font-size:clamp(2.1rem,5.2vw,3.4rem);line-height:1.12;margin-bottom:14px;max-width:17ch}
+.hero .lede{max-width:56ch;color:#e9e2cf;font-size:1.08rem;margin-bottom:26px}
+.hero .ctas .btn-ghost{color:#f0ead9;border-color:#f0ead9}
+.hero .ctas .btn-ghost:hover{background:#f0ead9;color:var(--green)}
+.openline{display:inline-block;background:rgba(217,164,65,.16);border:1px solid rgba(217,164,65,.5);color:var(--gold);padding:6px 12px;border-radius:999px;font-size:.9rem;margin-bottom:18px}
+
+/* stats strip */
+.strip{background:var(--brick);color:#fff}
+.strip .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding:20px 18px;text-align:center}
+.strip b{display:block;font-family:var(--serif);font-size:1.25rem}
+.strip span{font-size:.85rem;opacity:.92}
+
+/* sections */
+.sect{padding:52px 18px}
+.sect-alt{background:var(--cream-2)}
+.sect h2{font-family:var(--serif);font-size:1.7rem;margin-bottom:8px;color:var(--green-3)}
+.sect .sub{color:var(--ink-2);max-width:64ch;margin-bottom:26px}
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cards2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{font-family:var(--serif);font-size:1.15rem;color:var(--green-3);margin-bottom:8px}
+.card p{font-size:.95rem;color:var(--ink-2)}
+.card .more{display:inline-block;margin-top:10px;font-weight:600;text-decoration:none}
+.card .more:hover{text-decoration:underline}
+.lede{max-width:66ch}
+.note{font-size:.9rem;color:var(--ink-2)}
+
+/* split + quote */
+.split{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:start}
+.quote{border-left:4px solid var(--gold);background:var(--paper);padding:14px 16px;border-radius:0 10px 10px 0;margin:16px 0}
+.quote p{font-family:var(--serif);font-style:italic;font-size:1.02rem}
+.quote cite{display:block;margin-top:8px;font-style:normal;font-size:.85rem;color:var(--ink-2)}
+
+/* hours / info lists */
+.infogrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.infobox{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px}
+.infobox h3{font-family:var(--serif);color:var(--green-3);font-size:1.05rem;margin-bottom:10px}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.hours li:last-child{border-bottom:0}
+.hours .day{color:var(--ink-2)}
+.hours .closed{color:var(--brick-2);font-weight:600}
+
+/* menu */
+.menuhead{background:var(--green);color:#f6f1e4;padding:46px 18px 38px;text-align:center}
+.menuhead h1{font-family:var(--serif);font-size:clamp(1.9rem,4.5vw,2.7rem);margin-bottom:8px}
+.menuhead p{color:#ddd5c0;max-width:60ch;margin:0 auto}
+.msec{padding:34px 18px 6px}
+.msec h2{font-family:var(--serif);color:var(--green-3);font-size:1.45rem;border-bottom:3px solid var(--gold);display:inline-block;padding-bottom:4px;margin-bottom:18px}
+.mrow{display:grid;grid-template-columns:1fr;gap:2px;margin-bottom:16px;max-width:860px}
+.mrow .dish{font-weight:700;color:var(--ink)}
+.mrow .desc{font-size:.92rem;color:var(--ink-2)}
+.mnote{font-size:.88rem;color:var(--ink-2);font-style:italic;margin:4px 0 20px;max-width:860px}
+
+/* map */
+.mapbox{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+.mapbox iframe{display:block;width:100%;height:340px;border:0}
+
+/* form */
+.form{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px;max-width:560px}
+.form label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px;color:var(--green-3)}
+.form input,.form textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+.form textarea{min-height:110px;resize:vertical}
+.form button{margin-top:16px;background:var(--brick);color:#fff;border:0;border-radius:8px;padding:11px 20px;font-weight:700;cursor:pointer}
+.form button:hover{background:var(--brick-2)}
+.form .hint{font-size:.8rem;color:var(--ink-2);margin-top:10px}
+
+/* pagehead */
+.pagehead{background:var(--cream-2);border-bottom:1px solid var(--line);padding:40px 18px 30px}
+.pagehead h1{font-family:var(--serif);font-size:clamp(1.7rem,4vw,2.4rem);color:var(--green-3);margin-bottom:8px}
+.pagehead p{color:var(--ink-2);max-width:64ch}
+
+/* footer */
+.foot{background:var(--green-3);color:#d8d2c0;margin-top:40px}
+.footgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:22px;padding:36px 18px 10px}
+.footbrand{font-family:var(--serif);color:#fff;font-size:1.15rem;margin-bottom:8px}
+.foothead{color:var(--gold);font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.footline{font-size:.9rem;line-height:1.7}
+.foot a{color:#e9e2cf;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin:18px 18px 0;padding:14px 0 22px;text-align:center;font-size:.82rem}
+
+@media(max-width:860px){
+  .cards3,.cards2,.infogrid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .strip .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footgrid{grid-template-columns:1fr}
+  .nav{margin-left:0;width:100%}
+  .top .btn{display:none}
+}
+@media(max-width:480px){
+  .strip .stats{grid-template-columns:1fr 1fr}
+  .hero{padding:48px 16px 40px}
+}
