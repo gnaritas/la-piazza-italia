@@ -5,9 +5,40 @@
  "matched_name": "La Piazza Italia Ristorante",
  "matched_addr": "301 Town Center Blvd, Easton, PA 18040",
  "fid": "0x89c46d00117ca911:0x4437e477d9c15065",
- "source": "google-maps-listing",
- "harvested": "2026-12-11T04:46:59-0800",
- "count": 0,
- "photos": [],
- "photos_available_on_listing": 0
+ "source": "facebook-page",
+ "source_url": "https://www.facebook.com/profile.php?id=61591515746483",
+ "harvested": "2026-12-11T05:32:24-0800",
+ "count": 3,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/731865641_122095394553383858_3178644190038756118_n.jpg?stp=cp6_dst-jpg_fb50_s320x320_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=IXQgtfSk71wQ7kNvwGjg0Dg&_nc_oc=AdrMXLqFd_SVNdI9fehom1ELRWC6QFURWGkxRgrAi9z3KYqg7HnbwPaAld6oh_anOJV7YEwkaLCNBecks86hLryG&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=oSE3f1RARXRb6v_r9rGVUw&_nc_ss=7b3a8&oh=00_AQWGZ3OQ70QpmqQiw4ALjK_s2JhkiZSy_Fel0-4aPXjwEg&oe=6B21DCC7",
+   "bytes": 52682,
+   "w": 921,
+   "h": 383,
+   "sha256": "60969d93a7c6e77c",
+   "alt": "La Piazza Italia Ristorante grand-opening banner on the restaurant exterior"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/732681309_122095880955383858_685055082172112152_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s552x414&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=50ad20&_nc_ohc=c9hzYFyq9dYQ7kNvwHFWoe4&_nc_oc=Ado509lBWEw-TEjFZz89WzYvJlzRpYlMnGadSu1MRmTjWzlQjQiKbF6QfV051jngklrCmGaPuq679ks0WunwNPiE&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=oSE3f1RARXRb6v_r9rGVUw&_nc_ss=7b3a8&oh=00_AQX6zaobJ3kYFDpwpVPeIRnSSNDWgKkt8SSLgUkxt1tNGA&oe=6B21D13A",
+   "bytes": 13552,
+   "w": 414,
+   "h": 414,
+   "sha256": "f7d4c735705fff66",
+   "alt": "La Piazza Italia hanging sign \u2014 Authentic Italian Cuisine"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/732152399_122095389705383858_3285442239420925104_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s552x414&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7a06f5&_nc_ohc=oPhQGxllmSwQ7kNvwHMGnCc&_nc_oc=Adqd3e9oSjr55iMeFJn619ZQ_91DRMj57dhsc5lWSUziqIxRTjhnhsVrE6kSZhLbOAY_-gxl8JS6iCQdxAH2yloS&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=oSE3f1RARXRb6v_r9rGVUw&_nc_ss=7b3a8&oh=00_AQXUToI4U62lB6WWlILCCEkgnLdcZQ5tlFrQAQI9DTNXXg&oe=6B21E7DC",
+   "bytes": 18742,
+   "w": 414,
+   "h": 414,
+   "sha256": "ced1f43a2ba0a238",
+   "alt": "La Piazza Italia blade sign with Italian piazza illustration"
+  }
+ ],
+ "photos_available_on_listing": 3,
+ "vision_check": "3/3 read 'La Piazza Italia' branding (banner exterior + 2 sign images); no neighbor names (Giant/China Moon/Catanzareti/Ole Mexican) \u2014 card t_44f9ff7c rule",
+ "gbp_receipt": "photos_receipt_gbp.json (GBP listing: 0 photos, preserved for provenance)"
 }
