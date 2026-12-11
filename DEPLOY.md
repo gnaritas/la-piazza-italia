@@ -31,3 +31,12 @@ Card: t_54a3ec7b · Built 2026-12-11 (PST) · Build-only transaction (bank card 
 - POST /contact → 303 /thanks; MAILSENT <202612111321.20122366124@smtp-relay.mailin.fr> (final container)
 - Vision hunt 18 shots: fixed batch = béchamel accents ×3, Sauteed→Sautéed ×3, mobile nav ≤480px fit, footer divider content-width, sticky footer, centered form, Our Story + Send a note label unification; map blank = keyless-iframe harness artifact; remaining flags adjudicated lane-canon (dup Visit, footgrid 1.2/1/1, emoji=inline SVG, © 2026, Forks Town Centers plural = property's real name)
 - shop_tz seeded America/New_York (source: card-verified address); tz check rc=0 in-window
+
+## Gallery add (card t_44f9ff7c, 2026-12-11) — photos-first HOLD lifted
+- Source: FB Page facebook.com/profile.php?id=61591515746483 ("La Piazza Italia - Easton PA", 111 followers) — logged-out view yields exactly 3 unique photos (Photos/Albums/By tabs swept; lightbox adds nothing logged-out). IG @lapiazzaitalia_easton NOT needed (card rule: IG only if FB <3).
+- Vision check 3/3 PASS (card rule: brand must read "La Piazza Italia", no neighbor signage): 1) exterior grand-opening banner photo 921x383 (LA PIAZZA ITALIA RISTORANTE / GRAND OPENING), 2) hanging sign mockup 414x414, 3) blade sign mockup 414x414 — all read the brand; no Giant/China Moon/Catanzareti/Ole Mexican signage.
+- Receipt: photos/photos_receipt.json (source=facebook-page, count=3, per-photo url/bytes/w/h/sha256/alt); GBP 0-photo receipt preserved as photos_receipt_gbp.json.
+- Inject: shop_photos_inject.py → public/assets/shop/la-piazza-italia-{1,2,3}.jpg (51KB/13KB/18KB, all <150KB), gph-sec block in index.html after <main>, git f6d9862 committed+pushed, FINAL deploy 65e12494 SUCCESS (supersedes 70375262).
+- Proofs on 65e12494: INJECT-OK line (gph=2, imgs=3, assets=3/3, robots=OK, healthz=200, open=200 gif 43B, log=OK, verify=OK); standalone _verify.py PASS 0 fail/0 warn; render sweep 9 pages × 2 viewports PASS (shots/gallery/, 0 overflow, 0 console errors); vision pass on index_desktop.png — 3 images render, equal cards, no distortion (blank map box = keyless-iframe harness artifact).
+- Funnel re-probe on FINAL container: OPEN la-piazza-italia-photo + la-piazza-italia-gallery, CLICK la-piazza-italia-gallery-probe, CONTACT (303 /thanks), MAILSENT <202612111335.11158115678@smtp-relay.mailin.fr> — all canonical JSON lines in container logs.
+- Seat t_31774689 (t1 pitch) auto-promotes on this card's completion; its wake photos-gate (curl demo, count /assets/shop/ imgs) passes at 3.
